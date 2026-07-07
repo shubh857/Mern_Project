@@ -1,0 +1,761 @@
+* {
+    background-color: rgb(18, 17, 17);
+}
+
+/* NAVBAR SECTION-  */
+.heads {
+    gap: 40px;
+}
+@media screen and (max-width: 768px){
+    .heads {
+        gap: 25px;
+    }
+}
+.navbar {
+    /* background-color: rgb(205, 141, 210); */
+    height: auto;
+    position: relative;
+}
+
+.navbar-toggler:focus {
+    outline: none;
+    border: none;
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='white' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+ul a {
+    text-decoration: none;
+    color: black;
+}
+
+.head1 {
+    color: grey;
+}
+
+.head1.active {
+    color: grey !important;
+}
+
+.navbar.active {
+    color: grey;
+}
+
+/* HOME SECTION  */
+.home1 {
+    background-image: url(./../src/images/product.png);
+    background-size: cover;
+    background-position: center;
+    /* background-repeat: no-repeat; */
+    /* width: 100%; */
+    /* min-height: 100vh; */
+    display: flex;
+    padding: 100px 0;
+    align-items: center;
+}
+
+.trans {
+    background-color: transparent;
+}
+
+.home2 {
+    font-size: 30px;
+    color: #D5B07C;
+}
+
+.home3 {
+    font-size: 70px;
+    font-weight: 700;
+}
+
+@media screen and (max-width: 480px) {
+
+    .home3,
+    .about2,
+    .about3,
+    .about6,
+    .about7 {
+        font-size: 60px !important;
+        font-weight: 600 !important;
+    }
+
+}
+
+@media screen and (max-width: 390px) {
+
+    .home3,
+    .about2,
+    .about3,
+    .about6,
+    .about7 {
+        font-size: 40px !important;
+        font-weight: 500;
+    }
+    .we {
+        font-size: 14xpx;
+    }
+
+    .home2 {
+        font-size: 20px;
+    }
+
+    .home4 {
+        font-size: 45px !important;
+        font-weight: 500;
+    }
+
+}
+
+@media screen and (max-width: 460px) {
+    .buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .shop-btn {
+        font-size: 14px;
+        margin-left: 15px;
+        margin-top: 40px;
+        padding: 10px 25px !important;
+    }
+    .explore-btn {
+        font-size: 14px;
+        margin-top: 20px;
+        padding: 10px 20px !important;
+    }
+    .about5 {
+        padding: 10px 25px !important;
+    }
+
+    .wrapbutton,
+    .about2,
+    .about3 {
+        text-align: center;
+    }
+    .login1::placeholder,
+    .profile2::placeholder,
+    .reg2::placeholder,
+    .reset::placeholder,
+    .otprecover1::placeholder{
+        font-size: 12px !important;
+    }
+}
+
+@media screen and (max-width: 460px) {
+    .shop-btn {
+        margin-bottom: 10px;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .about6 {
+        font-size: 30px !important;
+    }
+}
+
+@media screen and (max-width: 596px) {
+    .homes {
+        text-align: center !important;
+    }
+}
+
+.home4 {
+    font-size: 65px;
+    color: #D5B07C;
+    font-weight: 700;
+}
+
+.shop-btn {
+    padding: 15px 35px;
+    font-weight: bold;
+    background-color: #D5B07C;
+    color: black;
+    border: 1px solid #D5B07C;
+}
+
+.shop-btn:hover {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+}
+
+.explore-btn {
+    padding: 15px 20px;
+    font-weight: bold;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+.explore-btn:hover {
+    background-color: #D5B07C;
+    color: black;
+    border: 1px solid #D5B07C;
+}
+
+.cate {
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.logout:active {
+    color: grey;
+}
+
+.logout {
+    color: grey;
+}
+
+.all {
+    background-color: antiquewhite;
+}
+
+.mensiq {
+    color: #D5B07C;
+    text-decoration: none;
+}
+
+
+.profile2 {
+    background-color: rgb(18, 17, 17);
+    color: white;
+}
+
+.profile2::placeholder {
+    color: white;
+}
+
+.profile2:focus {
+    box-shadow: none;
+    background-color: rgb(18, 17, 17);
+    border: 1px solid #D5B07C;
+    color: white;
+}
+
+.profile2:disabled {
+    background-color: rgb(18, 17, 17);
+    color: white;
+}
+
+.profile-btn:hover,
+.profile-btn:focus,
+.profile-btn:focus-visible {
+    background-color: rgb(18, 17, 17);
+    color: white;
+}
+
+.login3 {
+    background-color: aquamarine;
+}
+
+.card1,
+.profile1 {
+    width: 400px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.card1 {
+    border: 1px solid #D5B07C;
+}
+
+.reg1 {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 35px;
+    border: 1px solid #D5B07C;
+}
+
+.reg2 {
+    background-color: rgb(18, 17, 17);
+    color: white !important;
+}
+
+.reg2::placeholder {
+    color: white;
+}
+
+.reg2:focus {
+    box-shadow: none;
+    border-color: #D5B07C;
+    background-color: rgb(18, 17, 17);
+}
+
+.reg3,
+.login2 {
+    color: black;
+    background-color: #D5B07C;
+}
+
+.reg3:hover,
+.reg3:focus,
+.reg3:focus-visible {
+    color: white !important;
+    background-color: rgb(18, 17, 17);
+    border: 1px solid #D5B07C;
+}
+
+.login2:hover,
+.login2:focus,
+.login2:focus-visible {
+    color: white !important;
+    background-color: rgb(18, 17, 17);
+    border: 1px solid #D5B07C;
+}
+
+.login1 {
+    background-color: rgb(18, 17, 17) !important;
+    color: white !important;
+}
+
+.login1:focus {
+    box-shadow: none;
+    border: 1px solid #D5B07C;
+}
+
+.login1::placeholder {
+    color: white;
+    font-size: 15px;
+}
+
+
+/* RECOVERY  */
+
+.otprecover {
+    color: black;
+    border: 1px solid #D5B07C;
+    background-color: #D5B07C;
+}
+
+.otprecover:focus,
+.otprecover:focus,
+.otprecover:focus-visible {
+    box-shadow: none;
+    border: 1px solid #D5B07C;
+}
+
+.otprecover:hover {
+    border: 1px solid #D5B07C;
+    color: white;
+
+}
+
+.otprecover1:focus {
+    box-shadow: none;
+    outline: none;
+    border: 1px solid #D5B07C;
+}
+
+.otprecover1::placeholder {
+    color: white !important;
+    font-size: 15px;
+}
+.otprecover1 {
+    background-color: rgb(18, 17, 17) !important;
+}
+/* RESET SECTION  */
+
+.reset {
+    background-color: rgb(18, 17, 17);
+}
+
+.reset:focus {
+    background-color: rgb(18, 17, 17) !important;
+    box-shadow: none;
+    border: 1px solid #D5B07C;
+}
+
+.reset::placeholder {
+    color: white;
+}
+
+.resetbtn {
+    background-color: #D5B07C;
+}
+
+.resetbtn:hover,
+.resetbtn:focus,
+.resetbtn:focus-visible {
+    background-color: rgb(18, 17, 17);
+    border: 1px solid #D5B07C;
+    color: white;
+}
+
+
+
+
+
+
+/* PRODUCT SECTION  */
+.name,
+.price {
+    color: white;
+}
+
+.product1 {
+    border: none;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.prod2 {
+    border: 1px solid #D5B07C;
+}
+
+/* ABOUT SECTION  */
+.about1 {
+    background-image: url(./../src/images/about.png);
+    /* height: 100vh; */
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    display: flex;
+    align-items: center;
+}
+
+.about-content {
+    background: transparent;
+}
+
+.about2,
+.about3,
+.about4 {
+    background: transparent;
+}
+
+.about2,
+.about3 {
+    font-size: 70px;
+    font-weight: 700
+}
+
+.about3 {
+    color: #D5B07C;
+}
+
+.about5 {
+    color: white;
+    border: 1px solid white;
+    border-radius: 0px;
+
+}
+
+.about5:hover {
+    background-color: #D5B07C;
+    color: black;
+}
+
+.menstand {
+    height: auto;
+    display: block; 
+    object-fit: cover;
+}
+.me2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+@media screen and (min-width: 992px) and (max-width: 1170px)  {
+    .about6,
+    .about7 {
+        font-size: 40px !important;
+        /* font-weight: 700 !important; */
+    }
+    .about8 {
+        font-size: 15px;
+    }
+}
+@media screen and (max-width: 492px) {
+    .menstand{
+        display: none;
+    }
+}
+@media screen and (max-width: 443px) {
+    .about6,
+    .about7 {
+        font-size: 40px !important;
+        /* font-weight: 700 !important; */
+    }
+}
+@media screen and (max-width: 392px) {
+    .about6,
+    .about7 {
+        font-size: 30px !important;
+        /* font-weight: 700 !important; */
+    }
+    .about8 {
+        font-size: 13px;
+    }
+}
+@media screen and (max-width: 308px) {
+    .about6,
+    .about7 {
+        font-size: 25px !important;
+        /* font-weight: 700 !important; */
+    }
+}
+.second {
+    /* align-items: center; */
+}
+
+.about6,
+.about7 {
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.about7 {
+    color: #D5B07C;
+}
+
+.wrapbutton {
+    background: transparent;
+}
+
+
+/* CATEGORIES SECTION  */
+
+
+.category {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+
+
+/* CATEGORIES SECTION  */
+.line {
+    width: 80px;
+    height: 3px;
+    background-color: #D5B07C;
+}
+
+
+
+/* PRODUCT SECTION  */
+.add1 {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+}
+
+.add2:focus {
+    box-shadow: none;
+    border-color: black;
+}
+.add2 {
+    background-color: rgb(18, 17, 17);
+}
+.add2::placeholder {
+    color: white;
+}
+.add2:focus {
+    background-color: rgb(18, 17, 17);
+    color: white;
+    border: 1px solid #D5B07C;
+}
+.add2::file-selector-button {
+    background-color: rgb(18, 17, 17);
+    color: white;
+}
+.add2::file-selector-button:focus {
+    background-color: rgb(18, 17, 17);
+    color: white;
+    border: 1px solid #D5B07C;
+}
+.add2::file-selector-button:hover {
+    background-color: rgb(18, 17, 17) !important;
+    color: black;
+}
+
+/* FOOTER  */
+.end {
+    color: white;
+}
+.name {
+    text-decoration: none;
+    color: #D5B07C;
+}
+.f2 {
+    text-decoration: none;
+    color: white;
+}
+.box {
+    box-shadow: 0 -8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.dash {
+    background-color: rgb(50, 85, 85);
+    width: 200px;
+    height: 800px;
+}
+.dashbutton {
+    background-color: rgb(18, 17, 17);
+    border: 1px solid #D5B07C;
+}
+.dashbutton:hover {
+    color: black !important;
+    background-color: #D5B07C;
+    border: 1px solid #D5B07C;
+}
+.dashboard {
+    color: #D5B07C;
+}
+
+.dashboard2,
+.list-unstyled,
+.userss {
+    background: transparent !important;
+}
+.userss {
+    color: white;
+}
+.dpdn {
+    background-color: rgb(18, 17, 17);
+    color: white !important;
+}
+.add {
+    background-color: rgb(18, 17, 17) !important;
+    border: 1px solid #D5B07C !important;
+}
+.dpdn:hover {
+    background-color: rgb(18, 17, 17) !important;
+}
+.tableuser th,
+.tableuser td {
+    background-color: rgb(18, 17, 17) !important;
+    color: white !important;
+}
+
+.tableuser {
+    border: 1px solid #D5B07C;
+}
+
+.edit {
+    color: black;
+}
+
+.edit {
+    background-color: #D5B07C;
+}
+
+.edit:hover {
+    background-color: rgb(18, 17, 17);
+    border: 1px solid #D5B07C;
+}
+
+.delete {
+    color: white;
+    border: 1px solid white;
+}
+
+.delete:hover {
+    color: black;
+    background-color: #D5B07C;
+}
+
+.addproduct {
+    border: 1px solid #D5B07C;
+}
+
+.ap2 {
+    color: #D5B07C;
+}
+
+.subscribe {
+    color: black !important;
+    background-color: #D5B07C;
+}
+
+.subscribe:hover {
+    color: white !important;
+    background-color: transparent;
+    border: 1px solid #D5B07C;
+}
+
+.mail {
+    background-color: rgb(18, 17, 17);
+}
+
+.mail:focus {
+    background-color: rgb(18, 17, 17);
+    color: white;
+    box-shadow: none;
+    border: 1px solid #D5B07C;
+}
+
+.mail::placeholder {
+    color: white;
+}
+
+ul li {
+    list-style: none;
+}
+
+.dropdown-toggle {
+    color: white;
+}
+
+.users {
+    color: white;
+    border: none;
+}
+
+.users:active {
+    color: white;
+}
+
+.users:hover {
+    color: white;
+}
+
+.products {
+    border: none;
+}
+
+.products:hover {
+    color: white;
+}
+
+.active {
+    color: white !important;
+    background-color: transparent !important;
+}
+
+.add {
+    /* color: black !important; */
+    background-color: rgb(50, 85, 85);
+    border: none;
+}
+
+.forget {
+    text-decoration: none;
+    color: #D5B07C;
+}
+
+.useredit:focus {
+    box-shadow: none;
+    border: 1px solid #D5B07C;
+}
+
+.get1 {
+    border: 1px solid #D5B07C;
+    border-radius: 0px;
+}
